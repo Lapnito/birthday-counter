@@ -28,9 +28,24 @@
 <p align="center">
   <b>Langues :</b>
   <a href="README.md">English</a> ·
-  <a href="README.cs.md">Čeština</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português (BR)</a> ·
   <a href="README.de.md">Deutsch</a> ·
-  <a href="README.es.md">Español</a>
+  <a href="README.it.md">Italiano</a> ·
+  <a href="README.nl.md">Nederlands</a> ·
+  <a href="README.pl.md">Polski</a> ·
+  <a href="README.cs.md">Čeština</a> ·
+  <a href="README.uk.md">Українська</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.tr.md">Türkçe</a> ·
+  <a href="README.ar.md">العربية</a> ·
+  <a href="README.hi.md">हिन्दी</a> ·
+  <a href="README.zh-CN.md">中文</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.id.md">Bahasa Indonesia</a> ·
+  <a href="README.vi.md">Tiếng Việt</a> ·
+  <a href="README.th.md">ภาษาไทย</a>
 </p>
 
 ---
@@ -215,7 +230,7 @@ Assistance : tom@lapnito.cz
 - Toutes les données stockées localement ; aucun appel réseau, aucun compte, aucun cloud, aucune analytique
 - Étiquette de confidentialité App Store : « Data Not Collected »
 - Gratuit pour toujours — sans publicité, sans abonnement, sans achat intégré
-- Disponible dans ce dépôt en anglais, tchèque, allemand, espagnol et français
+- Disponible dans ce dépôt en 20 langues
 
 ## À propos du développeur
 
