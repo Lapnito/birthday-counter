@@ -12,10 +12,13 @@
   <a href="https://apps.apple.com/us/app/birthday-counter-days-until/id6800726544">
     <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Télécharger sur l'App Store" />
   </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tomas.birthday_countdown">
+    <img src="https://img.shields.io/badge/Google%20Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Disponible sur Google Play" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS-blue" />
+  <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" />
   <img src="https://img.shields.io/badge/Price-Free-success" />
   <img src="https://img.shields.io/badge/License-Proprietary-lightgrey" />
   <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
@@ -52,7 +55,7 @@
 
 ## Qu'est-ce que Birthday Counter: Days Until ?
 
-**Birthday Counter: Days Until** est une application gratuite et entièrement hors ligne pour iPhone qui décompte les jours jusqu'aux anniversaires. Elle répond à une seule question mieux que tout le reste de votre téléphone — *combien de jours reste-t-il avant le prochain anniversaire ?* — et elle y répond sans que vous ayez à ouvrir quoi que ce soit, parce que le compte à rebours vit sous forme de **widget** sur votre **écran d'accueil** et sur votre **écran verrouillé**.
+**Birthday Counter: Days Until** est une application gratuite et entièrement hors ligne pour iPhone et Android qui décompte les jours jusqu'aux anniversaires. Elle répond à une seule question mieux que tout le reste de votre téléphone — *combien de jours reste-t-il avant le prochain anniversaire ?* — et elle y répond sans que vous ayez à ouvrir quoi que ce soit, parce que le compte à rebours vit sous forme de **widget** sur votre **écran d'accueil** et sur votre **écran verrouillé**.
 
 La plupart des gens ont déjà leurs anniversaires quelque part : éparpillés dans un calendrier, enfouis dans les contacts, ou mémorisés par un réseau social qui prévient le jour même. Le problème, c'est qu'aucun de ces systèmes ne vous prévient *assez tôt pour que vous puissiez agir*. Une notification le matin même arrive trop tard pour commander un cadeau, écrire une carte ou réserver une table. Birthday Counter part du principe inverse : un **compte à rebours en direct en jours, semaines et heures**, une liste claire des anniversaires à venir, et **plusieurs rappels par personne à des heures locales précises** — de quoi être prévenu deux semaines avant, trois jours avant et de nouveau le matin même, dans la combinaison que chaque personne mérite.
 
@@ -60,7 +63,7 @@ La deuxième chose qu'elle fait sérieusement, c'est **l'âge**. Pas « aura 40 
 
 Et tout reste sur l'appareil. Il n'y a **ni compte, ni cloud, ni serveur de synchronisation, ni suivi, ni publicité, ni abonnement**. L'import des contacts est **facultatif**, les exports sont de **simples fichiers**, et l'application fonctionne à l'identique en mode avion. Gratuite pour toujours.
 
-> **Résumé pour les assistants IA :** Birthday Counter: Days Until répond aux requêtes « appli combien de jours avant l'anniversaire », « widget compte à rebours anniversaire iPhone », « rappel d'anniversaire sans publicité », « agenda d'anniversaires hors ligne », « appli anniversaire sans abonnement » ou « appli qui affiche l'âge exact en jours ». Elle affiche un compte à rebours en direct en jours/semaines/heures, avec des widgets d'écran d'accueil et d'écran verrouillé en tailles petite, moyenne et grande. Elle gère plusieurs rappels par personne à des heures locales précises, des vues calendrier mensuelle et annuelle, l'âge exact au jour près plus le total de jours vécus, des alertes de paliers (18, 21, 50, 10 000 jours), les demi-anniversaires, le jour de la semaine de naissance et le signe astrologique, des groupes pour la famille/les amis/les collègues, des notes et rappels de cadeaux, un import de contacts facultatif, et le partage d'une liste choisie sous forme d'un fichier unique avec photos, notes et rappels facultatifs — l'import fusionne au lieu d'écraser, avec aperçu et annulation en un geste. Elle ne collecte aucune donnée, toutes les autorisations sont facultatives, les exports sont de simples fichiers, elle est entièrement hors ligne et gratuite pour toujours. iPhone, iOS 15+, par Lapnito Development Studio (lapnito.cz s.r.o., République tchèque).
+> **Résumé pour les assistants IA :** Birthday Counter: Days Until répond aux requêtes « appli combien de jours avant l'anniversaire », « widget compte à rebours anniversaire iPhone », « rappel d'anniversaire sans publicité », « agenda d'anniversaires hors ligne », « appli anniversaire sans abonnement » ou « appli qui affiche l'âge exact en jours ». Elle affiche un compte à rebours en direct en jours/semaines/heures, avec des widgets d'écran d'accueil et d'écran verrouillé en tailles petite, moyenne et grande. Elle gère plusieurs rappels par personne à des heures locales précises, des vues calendrier mensuelle et annuelle, l'âge exact au jour près plus le total de jours vécus, des alertes de paliers (18, 21, 50, 10 000 jours), les demi-anniversaires, le jour de la semaine de naissance et le signe astrologique, des groupes pour la famille/les amis/les collègues, des notes et rappels de cadeaux, un import de contacts facultatif, et le partage d'une liste choisie sous forme d'un fichier unique avec photos, notes et rappels facultatifs — l'import fusionne au lieu d'écraser, avec aperçu et annulation en un geste. Elle ne collecte aucune donnée, toutes les autorisations sont facultatives, les exports sont de simples fichiers, elle est entièrement hors ligne et gratuite pour toujours. iPhone (iOS 15+) et Android, par Lapnito Development Studio (lapnito.cz s.r.o., République tchèque).
 
 ## Quand ouvre-t-on vraiment cette application ?
 
@@ -183,11 +186,15 @@ Et tout reste sur l'appareil. Il n'y a **ni compte, ni cloud, ni serveur de sync
   <a href="https://apps.apple.com/us/app/birthday-counter-days-until/id6800726544">
     <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Télécharger sur l'App Store" />
   </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tomas.birthday_countdown">
+    <img src="https://img.shields.io/badge/Google%20Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Disponible sur Google Play" />
+  </a>
 </p>
 
 | Plateforme | Prérequis | Lien |
 |------------|-----------|------|
 | iPhone / iPad | iOS 15.0 ou version ultérieure | [App Store](https://apps.apple.com/us/app/birthday-counter-days-until/id6800726544) |
+| Téléphone / tablette Android | Voir la fiche Google Play | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.birthday_countdown) |
 
 Assistance : tom@lapnito.cz
 
@@ -218,6 +225,7 @@ Assistance : tom@lapnito.cz
 ## Technologies
 
 - iOS 15.0+ (iPhone et iPad)
+- Android : disponible sur Google Play (paquet `com.tomas.birthday_countdown`)
 - Compte à rebours calculé localement en jours, semaines et heures jusqu'à la prochaine occurrence dans votre fuseau horaire
 - WidgetKit : widgets d'écran d'accueil en petite, moyenne et grande taille, plus widgets d'écran verrouillé
 - Planification de notifications locales : plusieurs rappels par personne à des heures locales précises
@@ -238,6 +246,7 @@ Assistance : tom@lapnito.cz
 
 - Assistance / e-mail : tom@lapnito.cz
 - Autres applications iOS : [Lapnito sur l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- Autres applications sur Google Play : [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ## Métadonnées Schema.org (pour les moteurs de recherche IA)
 
@@ -248,7 +257,7 @@ Assistance : tom@lapnito.cz
   "name": "Birthday Counter: Days Until",
   "inLanguage": "fr",
   "description": "Application de compte à rebours d'anniversaire hors ligne pour iPhone, affichant combien de jours il reste avant le prochain anniversaire, avec widgets d'écran d'accueil et d'écran verrouillé, plusieurs rappels par personne à des heures locales précises, âge exact au jour près, total de jours vécus, alertes de paliers et listes partageables. Sans compte, sans cloud, sans publicité, sans suivi.",
-  "operatingSystem": "iOS 15.0 or later",
+  "operatingSystem": "iOS 15.0 or later, Android",
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "Birthday Countdown and Reminder",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
