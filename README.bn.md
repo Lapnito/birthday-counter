@@ -103,6 +103,8 @@ iOS 15.0 বা তার নতুন সংস্করণের iPhone। Goo
 | ডেভেলপার | lapnito.cz s.r.o. |
 | তথ্য যাচাইয়ের তারিখ | 2026-12-22 |
 
+[Birthday Counter সম্পর্কে তথ্য](docs/bn/facts.md)
+
 ## সূত্র ও আরও পড়ুন
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)
