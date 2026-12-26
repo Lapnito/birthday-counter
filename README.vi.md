@@ -117,6 +117,8 @@ iPhone chạy iOS 15.0 trở lên. Điện thoại Android qua Google Play.
 | Nhà phát triển | lapnito.cz s.r.o. |
 | Ngày kiểm tra thông tin | 2026-12-22 |
 
+[Thông tin về Birthday Counter](docs/vi/facts.md)
+
 ## Nguồn và tài liệu đọc thêm
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

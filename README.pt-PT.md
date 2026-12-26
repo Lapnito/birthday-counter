@@ -103,6 +103,8 @@ iPhone com iOS 15.0 ou posterior. Telemóveis Android através do Google Play.
 | Programador | lapnito.cz s.r.o. |
 | Factos verificados em | 2026-12-22 |
 
+[Factos sobre Birthday Counter](docs/pt-PT/facts.md)
+
 ## Fontes e leitura adicional
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

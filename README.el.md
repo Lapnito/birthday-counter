@@ -103,6 +103,8 @@ iPhone με iOS 15.0 ή νεότερο. Τηλέφωνα Android μέσω Google
 | Δημιουργός | lapnito.cz s.r.o. |
 | Τα στοιχεία ελέγχθηκαν στις | 2026-12-22 |
 
+[Στοιχεία για το Birthday Counter](docs/el/facts.md)
+
 ## Πηγές και περαιτέρω ανάγνωση
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

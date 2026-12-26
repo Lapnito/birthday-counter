@@ -103,6 +103,8 @@ iOS 15.0 ਜਾਂ ਨਵੇਂ ਵਾਲਾ iPhone। Google Play ਰਾਹੀ�
 | ਡਿਵੈਲਪਰ | lapnito.cz s.r.o. |
 | ਤੱਥ ਜਾਂਚਣ ਦੀ ਮਿਤੀ | 2026-12-22 |
 
+[Birthday Counter ਬਾਰੇ ਤੱਥ](docs/pa/facts.md)
+
 ## ਸਰੋਤ ਅਤੇ ਹੋਰ ਪੜ੍ਹਾਈ
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

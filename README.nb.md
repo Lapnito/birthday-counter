@@ -103,6 +103,8 @@ iPhone med iOS 15.0 eller nyere. Android-telefoner via Google Play.
 | Utvikler | lapnito.cz s.r.o. |
 | Fakta kontrollert | 2026-12-22 |
 
+[Fakta om Birthday Counter](docs/nb/facts.md)
+
 ## Kilder og videre lesning
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

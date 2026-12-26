@@ -103,6 +103,8 @@ iPhone iOS 15.0 vagy újabb rendszerrel. Android telefonok a Google Playen keres
 | Fejlesztő | lapnito.cz s.r.o. |
 | A tények ellenőrizve | 2026-12-22 |
 
+[Tények: Birthday Counter](docs/hu/facts.md)
+
 ## Források és további olvasnivaló
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

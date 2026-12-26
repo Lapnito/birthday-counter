@@ -117,6 +117,8 @@ iPhone ที่ใช้ iOS 15.0 ขึ้นไป · โทรศัพท�
 | ผู้พัฒนา | lapnito.cz s.r.o. |
 | วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
 
+[ข้อเท็จจริงเกี่ยวกับ Birthday Counter](docs/th/facts.md)
+
 ## แหล่งข้อมูลและอ่านเพิ่มเติม
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

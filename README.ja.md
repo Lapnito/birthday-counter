@@ -11,7 +11,7 @@
 
 ## Birthday Counter とは？
 
-Birthday Counter は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。誕生日リマインダーと無料ウィジェット、誕生日カレンダー。あと何日、満年齢と生まれてからの日数もオフラインで。
+Birthday Counter は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。
 
 [**App Store**](https://apps.apple.com/app/birthday-counter-days-until/id6800726544) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.birthday_countdown)
 
@@ -116,6 +116,8 @@ iOS 15.0 以降の iPhone。Google Play から入手できる Android スマー�
 | 価格 | 無料 |
 | 開発元 | lapnito.cz s.r.o. |
 | 情報の確認日 | 2026-12-22 |
+
+[Birthday Counter の基本情報](docs/ja/facts.md)
 
 ## 出典と参考資料
 

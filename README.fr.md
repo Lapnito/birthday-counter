@@ -128,6 +128,8 @@ iPhone avec iOS 15.0 ou version ultérieure. Téléphones Android via Google Pla
 | Développeur | lapnito.cz s.r.o. |
 | Informations vérifiées le | 2026-12-22 |
 
+[Informations clés sur Birthday Counter](docs/fr/facts.md)
+
 ## Sources et lectures complémentaires
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

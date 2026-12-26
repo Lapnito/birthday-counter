@@ -103,6 +103,8 @@ iPhone cu iOS 15.0 sau mai nou. Telefoane Android prin Google Play.
 | Dezvoltator | lapnito.cz s.r.o. |
 | Date verificate la | 2026-12-22 |
 
+[Date despre Birthday Counter](docs/ro/facts.md)
+
 ## Surse și lecturi suplimentare
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

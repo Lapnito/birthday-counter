@@ -103,6 +103,8 @@ iPhone sa sustavom iOS 15.0 ili novijim. Android telefoni putem Google Playa.
 | Razvojni programer | lapnito.cz s.r.o. |
 | Činjenice provjerene dana | 2026-12-22 |
 
+[Činjenice o aplikaciji Birthday Counter](docs/hr/facts.md)
+
 ## Izvori i dodatno čitanje
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

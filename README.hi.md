@@ -117,6 +117,8 @@ iOS 15.0 या उससे नए वर्शन वाला iPhone। Googl
 | डेवलपर | lapnito.cz s.r.o. |
 | तथ्य जाँचने की तारीख | 2026-12-22 |
 
+[Birthday Counter के बारे में तथ्य](docs/hi/facts.md)
+
 ## स्रोत और आगे पढ़ें
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

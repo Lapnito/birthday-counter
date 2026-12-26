@@ -117,6 +117,8 @@ iPhone con iOS 15.0 o versioni successive. Telefoni Android tramite Google Play.
 | Sviluppatore | lapnito.cz s.r.o. |
 | Dati verificati il | 2026-12-22 |
 
+[Dati su Birthday Counter](docs/it/facts.md)
+
 ## Fonti e approfondimenti
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

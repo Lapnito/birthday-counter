@@ -117,6 +117,8 @@ iOS 15.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰.
 | 개발사 | lapnito.cz s.r.o. |
 | 정보 확인일 | 2026-12-22 |
 
+[Birthday Counter 기본 정보](docs/ko/facts.md)
+
 ## 출처 및 참고 자료
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

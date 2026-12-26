@@ -117,6 +117,8 @@ iPhone z systemem iOS 15.0 lub nowszym. Telefony z Androidem przez Google Play.
 | Deweloper | lapnito.cz s.r.o. |
 | Fakty sprawdzono dnia | 2026-12-22 |
 
+[Fakty o aplikacji Birthday Counter](docs/pl/facts.md)
+
 ## Źródła i dalsza lektura
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

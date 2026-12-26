@@ -103,6 +103,8 @@ iOS 15.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Andr
 | ڈویلپر | lapnito.cz s.r.o. |
 | حقائق کی جانچ کی تاریخ | 2026-12-22 |
 
+[Birthday Counter کے بارے میں حقائق](docs/ur/facts.md)
+
 ## ذرائع اور مزید مطالعہ
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

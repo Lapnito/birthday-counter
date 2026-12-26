@@ -117,6 +117,8 @@ iPhone з iOS 15.0 або новішою. Телефони Android через Go
 | Розробник | lapnito.cz s.r.o. |
 | Факти перевірено | 2026-12-22 |
 
+[Факти про Birthday Counter](docs/uk/facts.md)
+
 ## Джерела та додаткові матеріали
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

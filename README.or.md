@@ -11,7 +11,7 @@
 
 ## Birthday Counter କ’ଣ?
 
-Birthday Counter ହେଉଛି ଚେକ୍ ଡେଭେଲପର lapnito.cz s.r.o. ର iPhone ଓ Android ପାଇଁ ଏକ ମାଗଣା ଆପ୍। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ। ଆପ୍ ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ। ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ।
+Birthday Counter ହେଉଛି ଚେକ୍ ଡେଭେଲପର lapnito.cz s.r.o. ର iPhone ଓ Android ପାଇଁ ଏକ ମାଗଣା ଆପ୍। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ। ଆପ୍ ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ। ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ। ପରବର୍ତ୍ତୀ ଜନ୍ମଦିନକୁ ଆଉ କେତେ ଦିନ?
 
 [**App Store**](https://apps.apple.com/app/birthday-counter-days-until/id6800726544) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.birthday_countdown)
 
@@ -102,6 +102,8 @@ iOS 15.0 କିମ୍ବା ନୂଆ ଥିବା iPhone। Google Play ମା�
 | ମୂଲ୍ୟ | ମାଗଣା |
 | ଡେଭେଲପର | lapnito.cz s.r.o. |
 | ତଥ୍ୟ ଯାଞ୍ଚର ତାରିଖ | 2026-12-22 |
+
+[Birthday Counter ବିଷୟରେ ତଥ୍ୟ](docs/or/facts.md)
 
 ## ସୂତ୍ର ଓ ଅଧିକ ପଠନ
 

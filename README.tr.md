@@ -117,6 +117,8 @@ iOS 15.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telef
 | Geliştirici | lapnito.cz s.r.o. |
 | Bilgilerin kontrol tarihi | 2026-12-22 |
 
+[Birthday Counter hakkında bilgiler](docs/tr/facts.md)
+
 ## Kaynaklar ve ek okumalar
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

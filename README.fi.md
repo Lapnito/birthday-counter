@@ -11,7 +11,7 @@
 
 ## Mikä on Birthday Counter?
 
-Birthday Counter on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone ja Android. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi. Syntymäpäivämuistutukset, ilmaiset widgetit, ikä päivälleen. Ilman verkkoa.
+Birthday Counter on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone ja Android. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi. Syntymäpäivämuistutukset, ilmaiset widgetit, ikä päivälleen. Ilman verkkoa. Montako päivää seuraavaan syntymäpäivään on?
 
 [**App Store**](https://apps.apple.com/app/birthday-counter-days-until/id6800726544) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.birthday_countdown)
 
@@ -102,6 +102,8 @@ iPhone, jossa on iOS 15.0 tai uudempi. Android-puhelimet Google Playn kautta.
 | Hinta | ilmainen |
 | Kehittäjä | lapnito.cz s.r.o. |
 | Tiedot tarkistettu | 2026-12-22 |
+
+[Tietoja: Birthday Counter](docs/fi/facts.md)
 
 ## Lähteet ja lisälukemista
 

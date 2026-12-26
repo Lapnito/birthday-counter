@@ -103,6 +103,8 @@ Birthday Counter 是捷克開發商 lapnito.cz s.r.o. 推出的 iPhone 和 Andro
 | 開發商 | lapnito.cz s.r.o. |
 | 資訊查核日期 | 2026-12-22 |
 
+[Birthday Counter 基本資訊](docs/zh-Hant/facts.md)
+
 ## 資料來源與延伸閱讀
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)

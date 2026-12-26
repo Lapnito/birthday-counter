@@ -103,6 +103,8 @@ iPhone so systémom iOS 15.0 alebo novším. Telefóny s Androidom cez Google Pl
 | Vývojár | lapnito.cz s.r.o. |
 | Fakty overené dňa | 2026-12-22 |
 
+[Fakty o aplikácii Birthday Counter](docs/sk/facts.md)
+
 ## Zdroje a ďalšie čítanie
 
 - [Leap year (Wikipedia)](https://en.wikipedia.org/wiki/Leap_year)
